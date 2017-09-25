@@ -1,2 +1,2 @@
-* [[docs/Principles/Automate over Operate]]
-* [[docs/Principles/Succinctness over Repetition]]
+* [Automate over Operate](docs/Principles/Automate over Operate)
+* [Succintness over Repetition](docs/Principles/Succinctness over Repetition)
