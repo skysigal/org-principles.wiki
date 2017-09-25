@@ -1,3 +1,3 @@
-* [Automate over Operate](docs/Principles/Automate over Operate)
+* [Automate over Operate](docs/Principles/AutomateoverOperate)
 * [Succintness over Repetition](docs/Principles/Succinctness over Repetition)
 * [Test](docs/Principles/X)
